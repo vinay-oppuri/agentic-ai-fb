@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import PageHeader from "@/components/page-header";
-import { Button } from "@/componentsul/button";
+import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { CONCLUSION_TEXT } from "@/lib/constants";
 import { CheckCircle, Github } from "lucide-react";
